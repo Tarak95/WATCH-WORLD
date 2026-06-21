@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WATCH WORLD | Luxury Timepieces</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-icon">⌚</span>
+      <span class="logo-text">WATCH <span class="gold">WORLD</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#brands">Brands</a></li>
+      <li><a href="#products">Collection</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <i class="fas fa-search nav-icon"></i>
+      <i class="fas fa-shopping-bag nav-icon"></i>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="home">
+    <div class="hero-bg-text">TIME</div>
+    <div class="hero-content">
+      <p class="hero-sub">Bangladesh's Finest</p>
+      <h1 class="hero-title">Wear <span class="gold">Time</span><br/>Like Royalty</h1>
+      <p class="hero-desc">Discover the world's most prestigious watch brands — authentically yours, officially guaranteed.</p>
+      <div class="hero-btns">
+        <a href="#products" class="btn btn-primary">Explore Collection</a>
+        <a href="#brands" class="btn btn-outline">Our Brands</a>
+      </div>
+    </div>
+    <div class="hero-watch-display">
+      <div class="watch-ring outer"></div>
+      <div class="watch-ring middle"></div>
+      <div class="watch-ring inner"></div>
+      <div class="watch-face">
+        <div class="watch-hand hour" id="hourHand"></div>
+        <div class="watch-hand minute" id="minuteHand"></div>
+        <div class="watch-hand second" id="secondHand"></div>
+        <div class="watch-center"></div>
+        <span class="watch-brand-name">WW</span>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats-bar">
+    <div class="stat-item">
+      <h3 class="stat-num" data-target="33">0</h3>
+      <p>Global Brands</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <h3 class="stat-num" data-target="500">0</h3>
+      <p>Watch Models</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <h3 class="stat-num" data-target="15">0</h3>
+      <p>Years of Trust</p>
+    </div>
+    <div class="stat-divider"></div>
+    <div class="stat-item">
+      <h3 class="stat-num" data-target="20">0</h3>
+      <p>Showrooms</p>
+    </div>
+  </section>
+
+  <!-- ===== BRANDS ===== -->
+  <section class="brands-section" id="brands">
+    <div class="section-header">
+      <p class="section-tag">Authorized Dealer</p>
+      <h2 class="section-title">World-Class <span class="gold">Brands</span></h2>
+      <p class="section-desc">We carry 33 internationally acclaimed timepiece brands — all 100% authentic with official warranty.</p>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card">
+        <i class="fas fa-crown brand-icon"></i>
+        <h4>Rolex</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-gem brand-icon"></i>
+        <h4>Omega</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-star brand-icon"></i>
+        <h4>TAG Heuer</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-certificate brand-icon"></i>
+        <h4>Tissot</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-award brand-icon"></i>
+        <h4>Seiko</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-shield-alt brand-icon"></i>
+        <h4>Casio</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-bolt brand-icon"></i>
+        <h4>Citizen</h4>
+      </div>
+      <div class="brand-card">
+        <i class="fas fa-infinity brand-icon"></i>
+        <h4>Longines</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTS ===== -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <p class="section-tag">Curated Selection</p>
+      <h2 class="section-title">Featured <span class="gold">Collection</span></h2>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <div class="product-badge">New Arrival</div>
+        <div class="product-img-wrap">
+          <div class="product-watch-svg">
+            <svg viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="10" width="40" height="20" rx="4" fill="#b8962e"/>
+              <rect x="40" y="130" width="40" height="20" rx="4" fill="#b8962e"/>
+              <circle cx="60" cy="80" r="48" fill="#1a1a1a" stroke="#b8962e" stroke-width="3"/>
+              <circle cx="60" cy="80" r="38" fill="#111" stroke="#b8962e" stroke-width="1"/>
+              <line x1="60" y1="80" x2="60" y2="52" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="60" y1="80" x2="80" y2="80" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+              <line x1="60" y1="80" x2="55" y2="95" stroke="#c0392b" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="60" cy="80" r="4" fill="#d4af37"/>
+              <text x="60" y="105" text-anchor="middle" fill="#888" font-size="6" font-family="serif">WATCH WORLD</text>
+            </svg>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand">Rolex</p>
+          <h3 class="product-name">Submariner Date</h3>
+          <p class="product-detail">Automatic · Stainless Steel · 41mm</p>
+          <div class="product-footer">
+            <span class="product-price">৳ 8,50,000</span>
+            <button class="btn-cart"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card featured">
+        <div class="product-badge gold-badge">Bestseller</div>
+        <div class="product-img-wrap">
+          <div class="product-watch-svg">
+            <svg viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="10" width="40" height="20" rx="4" fill="#c0392b"/>
+              <rect x="40" y="130" width="40" height="20" rx="4" fill="#c0392b"/>
+              <circle cx="60" cy="80" r="48" fill="#1a1a1a" stroke="#c0392b" stroke-width="3"/>
+              <circle cx="60" cy="80" r="38" fill="#0a0a0a" stroke="#c0392b" stroke-width="1"/>
+              <line x1="60" y1="80" x2="60" y2="50" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="60" y1="80" x2="82" y2="75" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+              <line x1="60" y1="80" x2="48" y2="98" stroke="#c0392b" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="60" cy="80" r="4" fill="#c0392b"/>
+              <text x="60" y="105" text-anchor="middle" fill="#666" font-size="6" font-family="serif">WATCH WORLD</text>
+            </svg>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand">TAG Heuer</p>
+          <h3 class="product-name">Carrera Chronograph</h3>
+          <p class="product-detail">Automatic · Black Dial · 44mm</p>
+          <div class="product-footer">
+            <span class="product-price">৳ 3,20,000</span>
+            <button class="btn-cart"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-badge">Limited</div>
+        <div class="product-img-wrap">
+          <div class="product-watch-svg">
+            <svg viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="10" width="40" height="20" rx="4" fill="#2c3e50"/>
+              <rect x="40" y="130" width="40" height="20" rx="4" fill="#2c3e50"/>
+              <circle cx="60" cy="80" r="48" fill="#1a1a2e" stroke="#d4af37" stroke-width="3"/>
+              <circle cx="60" cy="80" r="38" fill="#16213e" stroke="#d4af37" stroke-width="0.5"/>
+              <line x1="60" y1="80" x2="60" y2="48" stroke="#d4af37" stroke-width="2.5" stroke-linecap="round"/>
+              <line x1="60" y1="80" x2="78" y2="68" stroke="#d4af37" stroke-width="2" stroke-linecap="round"/>
+              <line x1="60" y1="80" x2="52" y2="96" stroke="#e74c3c" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="60" cy="80" r="4" fill="#d4af37"/>
+              <text x="60" y="105" text-anchor="middle" fill="#555" font-size="6" font-family="serif">WATCH WORLD</text>
+            </svg>
+          </div>
+        </div>
+        <div class="product-info">
+          <p class="product-brand">Omega</p>
+          <h3 class="product-name">Seamaster 300M</h3>
+          <p class="product-detail">Automatic · Blue Dial · 42mm</p>
+          <div class="product-footer">
+            <span class="product-price">৳ 5,75,000</span>
+            <button class="btn-cart"><i class="fas fa-shopping-bag"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="view-all-wrap">
+      <a href="#" class="btn btn-outline">View All Collection <i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <!-- ===== WHY US ===== -->
+  <section class="why-section">
+    <div class="why-left">
+      <p class="section-tag">Why Choose Us</p>
+      <h2 class="section-title">The <span class="gold">Promise</span><br/>of Authenticity</h2>
+      <p class="why-desc">Every watch at WATCH WORLD comes with an official international warranty and a promise of genuine authenticity — no compromises, ever.</p>
+      <a href="#contact" class="btn btn-primary">Visit Our Store</a>
+    </div>
+    <div class="why-right">
+      <div class="why-item">
+        <div class="why-icon"><i class="fas fa-shield-alt"></i></div>
+        <div>
+          <h4>100% Authentic</h4>
+          <p>Every piece is verified genuine, sourced directly from authorized distributors.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><i class="fas fa-globe"></i></div>
+        <div>
+          <h4>International Warranty</h4>
+          <p>Official warranty cards and e-warranty support on all products.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><i class="fas fa-headset"></i></div>
+        <div>
+          <h4>Expert Service</h4>
+          <p>Our trained professionals offer after-sales care and servicing.</p>
+        </div>
+      </div>
+      <div class="why-item">
+        <div class="why-icon"><i class="fas fa-store"></i></div>
+        <div>
+          <h4>20+ Showrooms</h4>
+          <p>Experience luxury in person at our premium showrooms across Bangladesh.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <p class="section-tag">Our Story</p>
+      <h2 class="section-title">About <span class="gold">Watch World</span></h2>
+      <p>Watch World is Bangladesh's premier authorized watch retailer. For over 15 years, we have been the trusted destination for genuine luxury and lifestyle timepieces, serving thousands of satisfied customers across the country.</p>
+      <p>We believe that a watch is more than an accessory — it is a statement, a legacy, and a companion through life's greatest moments.</p>
+      <div class="about-tags">
+        <span class="tag">Authorized Retailer</span>
+        <span class="tag">Luxury Certified</span>
+        <span class="tag">Official Warranty</span>
+        <span class="tag">33+ Brands</span>
+      </div>
+    </div>
+    <div class="about-visual">
+      <div class="about-ring r1"></div>
+      <div class="about-ring r2"></div>
+      <div class="about-ring r3"></div>
+      <div class="about-center-text">
+        <span class="gold">WW</span>
+        <small>Est. 2009</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-tag">Get In Touch</p>
+      <h2 class="section-title">Visit <span class="gold">Our Store</span></h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <h4>Head Office</h4>
+            <p>Gulshan-1, Dhaka, Bangladesh</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-phone-alt"></i>
+          <div>
+            <h4>Phone</h4>
+            <p>+880 1700-000000</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <h4>Email</h4>
+            <p>info@watchworld.com.bd</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div>
+            <h4>Store Hours</h4>
+            <p>Sat–Thu: 10AM – 9PM<br/>Friday: 3PM – 9PM</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleForm(event)">
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="Your Email" required />
+        <input type="text" placeholder="Subject" />
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+        <div class="form-success" id="formSuccess">✅ Message sent! We'll get back to you soon.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-text large">WATCH <span class="gold">WORLD</span></span>
+        <p>Bangladesh's most trusted authorized watch retailer. Authenticity, elegance, and legacy — since 2009.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#brands">Brands</a></li>
+          <li><a href="#products">Collection</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Top Brands</h4>
+        <ul>
+          <li><a href="#">Rolex</a></li>
+          <li><a href="#">Omega</a></li>
+          <li><a href="#">TAG Heuer</a></li>
+          <li><a href="#">Tissot</a></li>
+          <li><a href="#">Seiko</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Warranty Info</a></li>
+          <li><a href="#">Watch Service</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Store Locator</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 WATCH WORLD. All Rights Reserved.</p>
+      <p>Designed with <span class="gold">♥</span> in Bangladesh</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
